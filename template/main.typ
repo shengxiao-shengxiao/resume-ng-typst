@@ -4,35 +4,23 @@
 // to customize this template and discover how it works.
 #show: project.with(
   title: "Resume-ng",
-  author: (name: "冯开宇"),
+  author: (name: "王贝宇"),
   contacts: 
     (
-      "+86 188-888-8888",
-       link("mailto:loveress01@outlook.com", "loveress01@outlook.com"),  
-       link("https://blog.fkynjyq.com", "blog.fkynjyq.com"),
-       link("https://github.com", "github.com/fky2015"),  
+      "+86 138-5186-4663",
+       link("mailto:nickwang0706@outlook.com", "nickwang0706@outlook.com"),  
     )
 )
 
 #resume-section("教育经历")
 #resume-education(
-  university: "北京理工大学",
-  degree: "学术型硕士研究生",
-  school: "网络空间安全，网络空间安全学院",
-  start: "2021-09",
-  end: "2024-06"
+  university: "江苏大学",
+  degree: "工学学士",
+  school: "自动化，电气信息工程学院",
+  start: "2023-09",
+  end: "2027-06"
 )[
 *GPA: 3.62/4.0*，主要研究方向为#strong("拜占庭共识算法")，在分布式系统领域方面有一定的研究和工程经验。*2024年应届生*。
-]
-
-#resume-education(
-  university: "北京理工大学",
-  degree: "工学学士",
-  school: "计算机科学与技术，计算机学院",
-  start: "2017-09",
-  end: "2021-06"
-)[
-*GPA: 3.7/4.0(专业前 3\%)*，获学业奖学金多次，全国大学生 XYZ 竞赛二等奖（2次），ZYX 竞赛三等奖。
 ]
 
 #resume-section[技术能力]
